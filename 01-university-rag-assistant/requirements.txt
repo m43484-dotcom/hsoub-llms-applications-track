@@ -1,0 +1,4 @@
+pypdf>=4.0,<8.0
+openai
+python-dotenv
+streamlit
